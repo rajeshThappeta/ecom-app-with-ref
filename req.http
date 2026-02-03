@@ -1,0 +1,33 @@
+###Create product req
+POST http://localhost:4000/product-api/products
+Content-Type: application/json
+
+{
+    "productName":"washing machine",
+    "price":50000,
+    "brand":"LG"
+}
+
+
+###Create User req
+POST http://localhost:4000/user-api/users
+Content-Type: application/json
+
+{
+    "name":"test",
+    "email":"test@mail.com",
+    "password":"",
+    "cart":[]
+}
+
+
+### Req to add product to cart
+PUT http://localhost:4000/user-api/user-cart/user-id/6980727a5d2e78cdab6897c3/product-id/69806c30b513aaaa37abd242
+
+
+### Read user by id
+GET http://localhost:4000/user-api/users/6980727a5d2e78cdab6897c3
+
+
+// findOne( { email: req.body.email })
+// findById(objid)
